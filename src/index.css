@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+.f-serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.f-ui{font-family:'Inter',ui-sans-serif,sans-serif}
+.f-caps{font-family:'Inter',ui-sans-serif,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:0.14em}
+.sb-fade{animation:sbfade .3s ease}
+@keyframes sbfade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.sb-fade{animation:none}}
+input:focus,button:focus,textarea:focus{outline:none}
+input:focus-visible,button:focus-visible,textarea:focus-visible{outline:1.5px solid rgba(20,20,19,.4);outline-offset:2px;border-radius:2px}
+input::placeholder{color:#B9B8B2}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:#E2E1DC;border-radius:4px}
+html,body{background:#FCFCFB}
