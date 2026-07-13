@@ -54,14 +54,14 @@ function Login() {
         <div className="mt-12 flex flex-col gap-6">
           <div>
             <div className="f-caps mb-1" style={{ fontSize: 9, color: T.mut }}>Email</div>
-            <input value={email} onChange={e => setEmail(e.target.value)} type="email" autoComplete="email"
+            <input value={email} onChange={e => setEmail(e.target.value)} type="email" autoComplete="email" aria-label="Email"
               onKeyDown={e => e.key === "Enter" && submit()}
               className="w-full py-2.5 bg-transparent"
               style={{ fontSize: 14, color: T.ink, border: "none", borderBottom: `1px solid ${T.line}` }} />
           </div>
           <div>
             <div className="f-caps mb-1" style={{ fontSize: 9, color: T.mut }}>Password</div>
-            <input value={password} onChange={e => setPassword(e.target.value)} type="password" autoComplete="current-password"
+            <input value={password} onChange={e => setPassword(e.target.value)} type="password" autoComplete="current-password" aria-label="Password"
               onKeyDown={e => e.key === "Enter" && submit()}
               className="w-full py-2.5 bg-transparent"
               style={{ fontSize: 14, color: T.ink, border: "none", borderBottom: `1px solid ${T.line}` }} />
